@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Bay Grand Prix — Kart Racer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage-wrap">
+  <div id="stage">
+    <canvas id="game-canvas" width="1280" height="720" aria-label="Lantern Bay Grand Prix kart racing game"></canvas>
+
+    <div id="menu-buttons" class="button-row" role="group" aria-label="Main menu">
+      <button id="btn-start" type="button" class="big-button primary">🏁 Start Race</button>
+      <button id="btn-how" type="button" class="big-button">How to Play</button>
+      <button id="btn-mute-menu" type="button" class="big-button">Sound: On</button>
+    </div>
+
+    <div id="how-buttons" class="button-row hidden" role="group" aria-label="How to play">
+      <button id="btn-how-back" type="button" class="big-button primary">Back</button>
+      <button id="btn-how-start" type="button" class="big-button">Start Race</button>
+    </div>
+
+    <div id="pause-buttons" class="button-row hidden" role="group" aria-label="Paused">
+      <button id="btn-resume" type="button" class="big-button primary">Resume</button>
+      <button id="btn-restart-pause" type="button" class="big-button">Restart</button>
+      <button id="btn-quit-pause" type="button" class="big-button">Main Menu</button>
+    </div>
+
+    <div id="result-buttons" class="button-row hidden" role="group" aria-label="Race results">
+      <button id="btn-race-again" type="button" class="big-button primary">Race Again</button>
+      <button id="btn-result-menu" type="button" class="big-button">Main Menu</button>
+    </div>
+
+    <button id="btn-item" type="button" class="hidden" tabindex="-1" aria-label="Use item">USE ITEM<br><span>E</span></button>
+    <button id="btn-mute" type="button" tabindex="-1" aria-label="Toggle sound">🔊</button>
+  </div>
+  <p id="hint-bar">Drive <b>W A S D</b> / arrows · Drift <b>Shift</b> · Item <b>E</b> · Pause <b>P</b> · Restart <b>R</b> · Mute <b>M</b> · or hold the <b>mouse</b> on the track sides to steer</p>
+</main>
+
+<script src="src/config.js"></script>
+<script src="src/track-data.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/kart-physics.js"></script>
+<script src="src/items.js"></script>
+<script src="src/ai-drivers.js"></script>
+<script src="src/scenery.js"></script>
+<script src="src/kart-art.js"></script>
+<script src="src/renderer.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/screens.js"></script>
+<script src="src/race-state.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
